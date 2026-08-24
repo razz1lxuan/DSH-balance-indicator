@@ -1,0 +1,10 @@
+# Build artifacts
+lib/
+node_modules/
+*.tsbuildinfo
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
