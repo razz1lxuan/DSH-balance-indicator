@@ -8,7 +8,7 @@
 - 点击进度条可**手动刷新**
 - 每次对话回合结束后**自动刷新**
 
-> 💡 **效果预览**：插件渲染在左侧边栏顶部品牌区（"DSH LOCAL BUILD"）正下方——约 8px 高的渐变进度条 + 余额数字。可以截图后保存为 `docs/screenshot.png`，并在此处插入 `![screenshot](docs/screenshot.png)`。
+![screenshot](docs/screenshot.png)
 
 > 余额数据来自 DeepSeek 官方 API `GET https://api.deepseek.com/user/balance`，由插件的 Host 半在本地代理请求，**API Key 不会暴露给浏览器**。
 
